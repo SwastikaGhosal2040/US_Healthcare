@@ -1,5 +1,7 @@
 # 02 · US Healthcare Analysis
 
+**Analysis, notebook and dashboard by:** Swastika Ghosal
+
 **Module:** Excel  **Dataset:** [Healthcare Dataset (Kaggle, prasad22)](https://www.kaggle.com/datasets/prasad22/healthcare-dataset)  **Column profile:** [DATA_PROFILE.md](DATA_PROFILE.md)
 
 > ⚠️ **This dataset is synthetic.** Values are randomly generated, so almost every group looks the same. That is itself the lesson: an analyst must say "no meaningful difference" when the data shows none, instead of inventing a story.
