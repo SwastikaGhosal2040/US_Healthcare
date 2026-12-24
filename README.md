@@ -4,6 +4,10 @@
 
 > ⚠️ **This dataset is synthetic.** Values are randomly generated, so almost every group looks the same. That is itself the lesson: an analyst must say "no meaningful difference" when the data shows none, instead of inventing a story.
 
+![US Healthcare Admissions Dashboard: slicers, six KPI cards and six charts](deliverables/Dashboard.png)
+
+*Interactive version: Dashboard sheet in [Healthcare_Analysis.xlsx](deliverables/Healthcare_Analysis.xlsx)*
+
 ---
 
 ## 1. Project description
@@ -84,7 +88,7 @@
 **Dashboard**
 - Slicers: Year, Condition, Insurer, Gender, Admission Type
 - KPI cards: Admissions, Revenue, Average bill, Average LOS, % Emergency, % Abnormal
-- Charts: monthly trend, revenue by insurer, condition mix, test-result mix
+- Charts: monthly trend, revenue by insurer, condition mix, test-result mix, age groups, admission-type share
 
 ---
 
@@ -137,5 +141,6 @@
 |---|---|
 | [deliverables/Healthcare_Analysis.xlsx](deliverables/Healthcare_Analysis.xlsx) | **Required.** Excel workbook: Raw → Clean → Pivots → EDA → Tests → Dashboard → Insights. Needs Excel 2021 or Microsoft 365; click **Enable Editing** so the pivots and slicers load |
 | [deliverables/LIMITATIONS.md](deliverables/LIMITATIONS.md) | **Required.** Short note on the limitations of synthetic data |
+| [deliverables/Dashboard.png](deliverables/Dashboard.png) | Extra: image of the Excel dashboard |
 | [US_Healthcare_Analysis.ipynb](US_Healthcare_Analysis.ipynb) | Extra: Python notebook covering the same analysis in 23 steps, with charts and statistical tests |
 | [data/healthcare_dataset_cleaned.csv](data/healthcare_dataset_cleaned.csv) | Extra: cleaned dataset, 50,000 rows × 24 columns |
