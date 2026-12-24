@@ -132,4 +132,9 @@
 
 ## 8. Deliverables
 
-`Healthcare_Analysis.xlsx` (Raw → Clean → Pivots → Tests → Dashboard → Insights) and a short note on synthetic-data limitations.
+| File | What it contains |
+|---|---|
+| [Healthcare_Analysis.xlsx](Healthcare_Analysis.xlsx) | Excel workbook: Raw → Clean → Pivots → EDA → Tests → Dashboard → Insights. Needs Excel 2021 or Microsoft 365; click **Enable Editing** so the pivots and slicers load |
+| [US_Healthcare_Analysis.ipynb](US_Healthcare_Analysis.ipynb) | Python notebook covering the same analysis in 23 steps, with charts and statistical tests |
+| [data/healthcare_dataset_cleaned.csv](data/healthcare_dataset_cleaned.csv) | Cleaned dataset: 54,966 rows × 24 columns |
+| [LIMITATIONS.md](LIMITATIONS.md) | Short note on the limitations of synthetic data |
